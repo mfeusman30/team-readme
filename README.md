@@ -1,5 +1,14 @@
 # Burgers
 
+## Table of contents
+|Section|link|
+|-----|---------------|
+|About|[About](#About)|
+|Members|[Members](#Members)|
+|Meeting Schedule|[Meeting Schedule](#Meeting-Schedule)|
+|Contact|[Contact](#Contact)|
+|Learning Goals|[Learning Goals](#Learning-Goals)|
+
 ## About
 
 This repository is for our branching and merge conflict activity.
@@ -13,6 +22,7 @@ This repository is for our branching and merge conflict activity.
 
 ## Meeting Schedule
 |Date|Time|
+|---------------|---------|
 |January 3, 2027|1:00 P.M.|
 |January 5, 2027|12:00 N.N|
 |January 7, 2027|11:30 A.M.|
