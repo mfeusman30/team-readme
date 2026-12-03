@@ -5,9 +5,9 @@
 |-----|---------------|
 |About|[About](#About)|
 |Members|[Members](#Members)|
-|Meeting Schedule|[Meeting Schedule](#MeetingSchedule)|
+|Meeting Schedule|[Meeting Schedule](#Meeting-Schedule)|
 |Contact|[Contact](#Contact)|
-|Learning Goals|[Learning Goals](#LearningGoals)|
+|Learning Goals|[Learning Goals](#Learning-Goals)|
 
 ## About
 
