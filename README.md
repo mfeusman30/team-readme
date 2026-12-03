@@ -1,5 +1,13 @@
 # Burgers
 
+## Table of contents
+|Section|link|
+|About|[About](#About)|
+|Members|[Members](#Members)|
+|Meeting Schedule|[Meeting Schedule](#MeetingSchedule)|
+|Contact|[Contact](#Contact)|
+|Learning Goals|[Learning Goals](#LearningGoals)|
+
 ## About
 
 This repository is for our branching and merge conflict activity.
