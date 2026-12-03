@@ -11,6 +11,15 @@ This repository is for our branching and merge conflict activity.
 |Mikayeel Faris E. Usman | Student A | https://github.com/mfeusman30|
 |Jeremiah J. Napoles | Student B | https://github.com/JJnapoles|
 
+## Tools We Use
+
+• Google meet
+
+• Google Chrome
+
+• Google Docs
+
+
 ## Contact
 
 Ask us questions through the issues tab.
