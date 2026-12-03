@@ -11,6 +11,12 @@ This repository is for our branching and merge conflict activity.
 |Mikayeel Faris E. Usman | Student A | https://github.com/mfeusman30|
 |Jeremiah J. Napoles | Student B | https://github.com/JJnapoles|
 
+## Meeting Schedule
+|Date|Time|
+|January 3, 2027|1:00 P.M.|
+|January 5, 2027|12:00 N.N|
+|January 7, 2027|11:30 A.M.|
+
 ## Contact
 
 Ask us questions through the issues tab.
